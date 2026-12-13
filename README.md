@@ -10,6 +10,8 @@ Use the search icon or press `/` to find papers, teaching materials, news and ot
 
 Personal website of Liang Qian, PhD student at The Hong Kong Polytechnic University. The site includes research interests, publications, teaching, education, news and academic resources in English and Chinese.
 
+The ICCE 2026 [award certificate](awards/icce-2026-award.pdf) and [nomination certificate](awards/icce-2026-nomination.pdf) are available separately. The [APSCE nomination list](https://apsce.net/news/papers-nominated-for-icce-2026-awards) identifies the paper as Track C7, Paper 56.
+
 The photograph of the summer school group presentation in Espoo comes from [the IPNL report at The Hong Kong Polytechnic University](https://www.polyu.edu.hk/aae/ipn-lab/us/en/news/2026-esa-gnss-summer-school/).
 
 This repository contains the static output built with Astro and Tailwind CSS for GitHub Pages. The production site is served from the root of the main branch. See [credits](credits.txt), [Noto Serif SC](noto-serif-license.txt) and [LeiBox](leibox.txt) for licenses and attribution.
