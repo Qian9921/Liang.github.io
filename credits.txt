@@ -1,3 +1,7 @@
+Map geometry from Natural Earth (www.naturalearthdata.com) via world-atlas.
+The day and night maps use the Natural Earth I projection. Markers represent
+aggregated countries or regions, independent of the base map artwork.
+
 Source Serif 4
 
 Google Inc.

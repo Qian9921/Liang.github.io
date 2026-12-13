@@ -4,6 +4,8 @@
 
 [Public site statistics](https://liang-qian-insights.afloatarbor512.chatgpt.site/?lang=en) · [公开访问统计](https://liang-qian-insights.afloatarbor512.chatgpt.site/)
 
+The [visitor map](https://qian9921.github.io/Liang.github.io/#visitors) shows the last 30 days of activity. Both the homepage and the public report use Natural Earth map data.
+
 Personal website of Liang Qian, PhD student at The Hong Kong Polytechnic University. The site includes research interests, publications, teaching, education, news and academic resources in English and Chinese.
 
 The photograph of the summer school group presentation in Espoo comes from [the IPNL report at The Hong Kong Polytechnic University](https://www.polyu.edu.hk/aae/ipn-lab/us/en/news/2026-esa-gnss-summer-school/).
