@@ -4,7 +4,7 @@
 
 [Public site statistics](https://liang-qian-insights.afloatarbor512.chatgpt.site/?lang=en) · [公开访问统计](https://liang-qian-insights.afloatarbor512.chatgpt.site/)
 
-The [visitor map](https://qian9921.github.io/Liang.github.io/#visitors) shows the last 30 days of activity. Both the homepage and the public report use Natural Earth map data.
+The [visitor map](https://qian9921.github.io/Liang.github.io/#visitors) shows page views and link clicks by region for today or the last 30 days in Hong Kong time. Counts refresh every 10 seconds while the map is in view. Regions are estimated from network location. Both the homepage and the public report use Natural Earth map data.
 
 Use the search icon or press `/` to find papers, teaching materials, news and other public resources. Search terms stay in the browser.
 
