@@ -1,0 +1,51 @@
+Interactions on Liang Qian's academic site
+https://github.com/leishifu666/LeiBox | https://leibox.pantoria.cn/
+Adapted from the vanilla component packages by LeiBox. Package index revision
+a1be344b259896e1e14db4d449255d090bc6d9a8d8255a996ead3c21b1e59b12
+
+Liquid Glass Navigation / glass highlight spring
+Design reference @jesse_vermeulen, https://x.com/jesse_vermeulen/status/2068672515077992636/video/1
+https://leibox.pantoria.cn/docs/components/liquid-glass-navigation
+Ink Spread Carousel / 2D transition geometry
+Design reference Lorenzo Cabra, https://x.com/cabralorenzo/status/2114082220566860026/video/1
+https://leibox.pantoria.cn/docs/components/ink-spread-carousel
+Sailing TOC / scroll tracking and motion
+Design reference Emir Ayaz, https://x.com/emirayaz/status/2113414926911881647/video/1
+https://leibox.pantoria.cn/docs/components/sailing-toc
+Perforated Stamp Cards / paper springs
+Design reference @devxnuj, https://x.com/devxnuj/status/2004205160231587851/photo/1
+https://leibox.pantoria.cn/docs/components/perforated-stamp-cards
+
+Site-specific TypeScript, SVG and CSS adaptations. No demo images, fonts, brand
+artwork, recordings or interface copy from these packages are included.
+The reference designs remain with their creators. No endorsement is implied.
+https://github.com/leishifu666/LeiBox/blob/main/COPYRIGHT.md
+
+# MIT + Commons Clause License Condition v1.0
+
+Copyright (c) 2026 David Haz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, and distribute the Software **as part of
+an application, website, or product**, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+## Commons Clause Restriction
+
+You may use this Software, including for any commercial purpose, **so long as
+you do not sell, sublicense, or redistribute the components themselves -
+whether alone, in a bundle, or as a ported version.**
+
+## No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

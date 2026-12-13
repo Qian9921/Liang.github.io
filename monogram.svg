@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="64" height="64" fill="currentColor">
+  <style>
+    :root { color:#112c47 }
+    @media (prefers-color-scheme:dark) { :root { color:#f3f7ff } }
+  </style>
+  <path d="M47 89C20 88 1 69 1 45C1 20 21 2 47 2C73 2 93 20 93 45Q93 61 78 74L66 68Q76 58 76 44C76 25 64 12 47 12C29 12 18 25 18 45C18 66 27 81 47 89Z"/>
+  <path d="M43 18V54Q50 56 57 64Q43 57 24 66Q35 48 43 18Z"/>
+  <path d="M20 76C48 49 78 96 99 78C80 114 50 60 20 76Z"/>
+  <path fill="#df482f" d="M50 22Q58 39 71 53Q57 54 50 50Z"/>
+</svg>
